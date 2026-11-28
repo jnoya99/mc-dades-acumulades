@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-11-28T05:00",
-  "captured_at": "2026-11-28T07:53:31Z",
+  "captured_at": "2026-11-28T16:54:41Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 68,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 251.0,
       "pres": 1017.1,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-11-28T05:00",
+      "fint": "2026-11-28T04:00:00+0000",
+      "prec": 0.0,
+      "hr": 87.0,
+      "ta": 9.4,
+      "tamax": 10.0,
+      "tamin": 9.4,
+      "vmax": 7.7,
+      "vv": 4.1,
+      "dv": 258.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -65,6 +85,26 @@
       "dv": null,
       "pres": null,
       "ubi": "VALLS"
+    },
+    {
+      "id": "AE_0042Y",
+      "indicativo": "0042Y",
+      "name": "TARRAGONA",
+      "lon": 1.25,
+      "lat": 41.12,
+      "elev": 55,
+      "hour": "2026-11-28T05:00",
+      "fint": "2026-11-28T04:00:00+0000",
+      "prec": 0.0,
+      "hr": 84.0,
+      "ta": 6.9,
+      "tamax": 7.1,
+      "tamin": 6.9,
+      "vmax": 1.7,
+      "vv": 0.2,
+      "dv": 101.0,
+      "pres": null,
+      "ubi": "TARRAGONA  FAC. GEOGRAFIA"
     },
     {
       "id": "AE_0061X",
