@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-11-29T05:00",
-  "captured_at": "2026-11-29T07:31:21Z",
+  "captured_at": "2026-11-29T16:57:40Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 68,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 342.0,
       "pres": 1020.4,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-11-29T05:00",
+      "fint": "2026-11-29T04:00:00+0000",
+      "prec": 0.0,
+      "hr": 98.0,
+      "ta": 7.9,
+      "tamax": 7.9,
+      "tamin": 7.1,
+      "vmax": 2.6,
+      "vv": 0.4,
+      "dv": 273.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -865,6 +885,26 @@
       "dv": null,
       "pres": null,
       "ubi": "TORÀ"
+    },
+    {
+      "id": "AE_9650X",
+      "indicativo": "9650X",
+      "name": "ARTESA DE SEGRE",
+      "lon": 1.11,
+      "lat": 41.88,
+      "elev": 400,
+      "hour": "2026-11-29T05:00",
+      "fint": "2026-11-29T04:00:00+0000",
+      "prec": 0.0,
+      "hr": 89.0,
+      "ta": 1.7,
+      "tamax": 1.8,
+      "tamin": 1.5,
+      "vmax": null,
+      "vv": null,
+      "dv": null,
+      "pres": null,
+      "ubi": "ARTESA DE SEGRE"
     },
     {
       "id": "AE_9657X",
