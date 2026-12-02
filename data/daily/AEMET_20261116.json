@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-11-16",
-  "captured_at": "2026-12-01T10:29:27Z",
+  "captured_at": "2026-12-02T17:18:50Z",
   "source": "aemet-opendata",
   "n_stations": 69,
   "stations": [
@@ -300,7 +300,7 @@
       "tmed": "11,2",
       "hrMedia": "81",
       "hrMax": "99",
-      "hrMin": "66",
+      "hrMin": "65",
       "velmedia": "2,5",
       "racha": "8,1",
       "dir": "22",
@@ -522,7 +522,7 @@
       "tmax": null,
       "tmin": null,
       "tmed": null,
-      "hrMedia": "75",
+      "hrMedia": "74",
       "hrMax": null,
       "hrMin": null,
       "velmedia": "1,9",
@@ -533,7 +533,7 @@
         "TX": null,
         "N": null,
         "HX": null,
-        "HR": 75,
+        "HR": 74,
         "W": 9.7,
         "WDG": 25
       }
@@ -606,7 +606,7 @@
       "tmax": "13,5",
       "tmin": "7,4",
       "tmed": "10,4",
-      "hrMedia": "80",
+      "hrMedia": "79",
       "hrMax": "86",
       "hrMin": "70",
       "velmedia": null,
@@ -617,7 +617,7 @@
         "TX": 13.5,
         "N": 7.4,
         "HX": 86,
-        "HR": 80,
+        "HR": 79,
         "W": null,
         "WDG": null
       }
@@ -690,7 +690,7 @@
       "tmax": "13,2",
       "tmin": "3,2",
       "tmed": "8,2",
-      "hrMedia": "86",
+      "hrMedia": "85",
       "hrMax": "100",
       "hrMin": "68",
       "velmedia": "2,5",
@@ -701,7 +701,7 @@
         "TX": 13.2,
         "N": 3.2,
         "HX": 100,
-        "HR": 86,
+        "HR": 85,
         "W": 12.8,
         "WDG": 24
       }
@@ -718,7 +718,7 @@
       "tmax": "13,7",
       "tmin": "2,7",
       "tmed": "8,2",
-      "hrMedia": "70",
+      "hrMedia": "68",
       "hrMax": "90",
       "hrMin": "51",
       "velmedia": "2,8",
@@ -729,7 +729,7 @@
         "TX": 13.7,
         "N": 2.7,
         "HX": 90,
-        "HR": 70,
+        "HR": 68,
         "W": 12.5,
         "WDG": 28
       }
@@ -802,7 +802,7 @@
       "tmax": "18,0",
       "tmin": "5,0",
       "tmed": "11,5",
-      "hrMedia": "78",
+      "hrMedia": "77",
       "hrMax": "100",
       "hrMin": "56",
       "velmedia": "1,4",
@@ -813,7 +813,7 @@
         "TX": 18,
         "N": 5,
         "HX": 100,
-        "HR": 78,
+        "HR": 77,
         "W": 21.7,
         "WDG": 22
       }
@@ -830,7 +830,7 @@
       "tmax": "13,5",
       "tmin": "7,1",
       "tmed": "10,3",
-      "hrMedia": "81",
+      "hrMedia": "80",
       "hrMax": "93",
       "hrMin": "70",
       "velmedia": "2,5",
@@ -841,7 +841,7 @@
         "TX": 13.5,
         "N": 7.1,
         "HX": 93,
-        "HR": 81,
+        "HR": 80,
         "W": 17.2,
         "WDG": 30
       }
@@ -1026,7 +1026,7 @@
       "tmax": "16,4",
       "tmin": "7,5",
       "tmed": "12,0",
-      "hrMedia": "89",
+      "hrMedia": "90",
       "hrMax": "100",
       "hrMin": "72",
       "velmedia": "0,3",
@@ -1037,7 +1037,7 @@
         "TX": 16.4,
         "N": 7.5,
         "HX": 100,
-        "HR": 89,
+        "HR": 90,
         "W": 2.2,
         "WDG": 99
       }
@@ -1138,7 +1138,7 @@
       "tmax": "14,3",
       "tmin": "5,1",
       "tmed": "9,7",
-      "hrMedia": "79",
+      "hrMedia": "77",
       "hrMax": "94",
       "hrMin": "58",
       "velmedia": "1,4",
@@ -1149,7 +1149,7 @@
         "TX": 14.3,
         "N": 5.1,
         "HX": 94,
-        "HR": 79,
+        "HR": 77,
         "W": 6.9,
         "WDG": 26
       }
@@ -1194,7 +1194,7 @@
       "tmax": "12,1",
       "tmin": "2,6",
       "tmed": "7,4",
-      "hrMedia": "83",
+      "hrMedia": "82",
       "hrMax": "100",
       "hrMin": "63",
       "velmedia": "0,8",
@@ -1205,7 +1205,7 @@
         "TX": 12.1,
         "N": 2.6,
         "HX": 100,
-        "HR": 83,
+        "HR": 82,
         "W": 7.2,
         "WDG": 34
       }
@@ -1250,7 +1250,7 @@
       "tmax": "15,9",
       "tmin": "7,4",
       "tmed": "11,6",
-      "hrMedia": "88",
+      "hrMedia": "87",
       "hrMax": "98",
       "hrMin": "75",
       "velmedia": null,
@@ -1261,7 +1261,7 @@
         "TX": 15.9,
         "N": 7.4,
         "HX": 98,
-        "HR": 88,
+        "HR": 87,
         "W": null,
         "WDG": null
       }
@@ -1306,7 +1306,7 @@
       "tmax": "12,5",
       "tmin": "6,3",
       "tmed": "9,4",
-      "hrMedia": "79",
+      "hrMedia": "78",
       "hrMax": "99",
       "hrMin": "59",
       "velmedia": "0,6",
@@ -1317,7 +1317,7 @@
         "TX": 12.5,
         "N": 6.3,
         "HX": 99,
-        "HR": 79,
+        "HR": 78,
         "W": 3.9,
         "WDG": 16
       }
@@ -1418,7 +1418,7 @@
       "tmax": null,
       "tmin": null,
       "tmed": null,
-      "hrMedia": "79",
+      "hrMedia": "78",
       "hrMax": null,
       "hrMin": null,
       "velmedia": null,
@@ -1429,7 +1429,7 @@
         "TX": null,
         "N": null,
         "HX": null,
-        "HR": 79,
+        "HR": 78,
         "W": null,
         "WDG": null
       }
@@ -1446,7 +1446,7 @@
       "tmax": "15,8",
       "tmin": "10,0",
       "tmed": "12,9",
-      "hrMedia": "84",
+      "hrMedia": "83",
       "hrMax": "95",
       "hrMin": "74",
       "velmedia": "2,8",
@@ -1457,7 +1457,7 @@
         "TX": 15.8,
         "N": 10,
         "HX": 95,
-        "HR": 84,
+        "HR": 83,
         "W": 7.2,
         "WDG": 24
       }
@@ -1502,7 +1502,7 @@
       "tmax": "14,6",
       "tmin": "5,5",
       "tmed": "10,0",
-      "hrMedia": "90",
+      "hrMedia": "89",
       "hrMax": "100",
       "hrMin": "74",
       "velmedia": "1,9",
@@ -1513,7 +1513,7 @@
         "TX": 14.6,
         "N": 5.5,
         "HX": 100,
-        "HR": 90,
+        "HR": 89,
         "W": 8.6,
         "WDG": 28
       }
@@ -1558,7 +1558,7 @@
       "tmax": "12,5",
       "tmin": "0,2",
       "tmed": "6,4",
-      "hrMedia": "83",
+      "hrMedia": "82",
       "hrMax": "98",
       "hrMin": "59",
       "velmedia": "0,6",
@@ -1569,7 +1569,7 @@
         "TX": 12.5,
         "N": 0.2,
         "HX": 98,
-        "HR": 83,
+        "HR": 82,
         "W": 8.1,
         "WDG": 24
       }
@@ -1614,7 +1614,7 @@
       "tmax": "16,9",
       "tmin": "10,4",
       "tmed": "13,6",
-      "hrMedia": "75",
+      "hrMedia": "74",
       "hrMax": "87",
       "hrMin": "60",
       "velmedia": null,
@@ -1625,7 +1625,7 @@
         "TX": 16.9,
         "N": 10.4,
         "HX": 87,
-        "HR": 75,
+        "HR": 74,
         "W": null,
         "WDG": null
       }
@@ -1698,7 +1698,7 @@
       "tmax": "20,7",
       "tmin": "10,1",
       "tmed": "15,4",
-      "hrMedia": "64",
+      "hrMedia": "63",
       "hrMax": "87",
       "hrMin": "46",
       "velmedia": null,
@@ -1709,7 +1709,7 @@
         "TX": 20.7,
         "N": 10.1,
         "HX": 87,
-        "HR": 64,
+        "HR": 63,
         "W": null,
         "WDG": null
       }
@@ -1922,7 +1922,7 @@
       "tmax": "18,0",
       "tmin": "3,7",
       "tmed": "10,8",
-      "hrMedia": "63",
+      "hrMedia": "61",
       "hrMax": "95",
       "hrMin": "38",
       "velmedia": "3,1",
@@ -1933,7 +1933,7 @@
         "TX": 18,
         "N": 3.7,
         "HX": 95,
-        "HR": 63,
+        "HR": 61,
         "W": 13.9,
         "WDG": 22
       }
