@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-11-17",
-  "captured_at": "2026-12-02T17:18:50Z",
+  "captured_at": "2026-12-03T21:24:28Z",
   "source": "aemet-opendata",
-  "n_stations": 69,
+  "n_stations": 70,
   "stations": [
     {
       "id": "AE_0002I",
@@ -752,6 +752,34 @@
         "HR": 88,
         "W": 6.9,
         "WDG": 15
+      }
+    },
+    {
+      "id": "AE_0341",
+      "indicativo": "0341",
+      "name": "TONA (ESCOLA)",
+      "lon": 2.22,
+      "lat": 41.85,
+      "elev": 607,
+      "provincia": "BARCELONA",
+      "prec": "0,0",
+      "tmax": "16,6",
+      "tmin": "11,6",
+      "tmed": "14,1",
+      "hrMedia": "81",
+      "hrMax": "90",
+      "hrMin": "73",
+      "velmedia": "3,6",
+      "racha": "12,8",
+      "dir": "27",
+      "cell": {
+        "P": 0,
+        "TX": 16.6,
+        "N": 11.6,
+        "HX": 90,
+        "HR": 81,
+        "W": 12.8,
+        "WDG": 27
       }
     },
     {
