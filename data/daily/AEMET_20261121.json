@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-11-21",
-  "captured_at": "2026-12-04T10:58:03Z",
+  "captured_at": "2026-12-05T03:27:59Z",
   "source": "aemet-opendata",
-  "n_stations": 70,
+  "n_stations": 71,
   "stations": [
     {
       "id": "AE_0002I",
@@ -1348,6 +1348,34 @@
         "HR": 87,
         "W": 3.3,
         "WDG": 9
+      }
+    },
+    {
+      "id": "AE_9660",
+      "indicativo": "9660",
+      "name": "SANT MAURICI (LLAC)",
+      "lon": 1.01,
+      "lat": 42.58,
+      "elev": 1907,
+      "provincia": "LLEIDA",
+      "prec": "5,2",
+      "tmax": "4,8",
+      "tmin": "-0,8",
+      "tmed": "2,0",
+      "hrMedia": "85",
+      "hrMax": "97",
+      "hrMin": "71",
+      "velmedia": null,
+      "racha": null,
+      "dir": null,
+      "cell": {
+        "P": 5.2,
+        "TX": 4.8,
+        "N": -0.8,
+        "HX": 97,
+        "HR": 85,
+        "W": null,
+        "WDG": null
       }
     },
     {

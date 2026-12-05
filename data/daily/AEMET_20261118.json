@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-11-18",
-  "captured_at": "2026-12-04T10:58:03Z",
+  "captured_at": "2026-12-05T03:27:59Z",
   "source": "aemet-opendata",
-  "n_stations": 69,
+  "n_stations": 71,
   "stations": [
     {
       "id": "AE_0002I",
@@ -228,6 +228,34 @@
         "HR": 70,
         "W": 8.6,
         "WDG": 33
+      }
+    },
+    {
+      "id": "AE_0076",
+      "indicativo": "0076",
+      "name": "BARCELONA AEROPUERTO",
+      "lon": 2.07,
+      "lat": 41.29,
+      "elev": 4,
+      "provincia": "BARCELONA",
+      "prec": "0,0",
+      "tmax": null,
+      "tmin": null,
+      "tmed": null,
+      "hrMedia": null,
+      "hrMax": null,
+      "hrMin": null,
+      "velmedia": null,
+      "racha": null,
+      "dir": null,
+      "cell": {
+        "P": 0,
+        "TX": null,
+        "N": null,
+        "HX": null,
+        "HR": null,
+        "W": null,
+        "WDG": null
       }
     },
     {
@@ -1320,6 +1348,34 @@
         "HR": 80,
         "W": 9.2,
         "WDG": 15
+      }
+    },
+    {
+      "id": "AE_9660",
+      "indicativo": "9660",
+      "name": "SANT MAURICI (LLAC)",
+      "lon": 1.01,
+      "lat": 42.58,
+      "elev": 1907,
+      "provincia": "LLEIDA",
+      "prec": "16,2",
+      "tmax": "10,5",
+      "tmin": "5,0",
+      "tmed": "7,8",
+      "hrMedia": "87",
+      "hrMax": "98",
+      "hrMin": "64",
+      "velmedia": null,
+      "racha": null,
+      "dir": null,
+      "cell": {
+        "P": 16.2,
+        "TX": 10.5,
+        "N": 5,
+        "HX": 98,
+        "HR": 87,
+        "W": null,
+        "WDG": null
       }
     },
     {
