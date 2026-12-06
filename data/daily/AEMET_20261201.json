@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-12-01",
-  "captured_at": "2026-12-05T03:27:59Z",
+  "captured_at": "2026-12-06T03:04:30Z",
   "source": "aemet-opendata",
   "n_stations": 71,
   "stations": [
@@ -238,7 +238,7 @@
       "lat": 41.29,
       "elev": 4,
       "provincia": "BARCELONA",
-      "prec": null,
+      "prec": "0,0",
       "tmax": "16,4",
       "tmin": "8,5",
       "tmed": "12,4",
@@ -246,15 +246,15 @@
       "hrMax": "88",
       "hrMin": "60",
       "velmedia": "3,3",
-      "racha": "13,9",
+      "racha": "9,7",
       "dir": "34",
       "cell": {
-        "P": null,
+        "P": 0,
         "TX": 16.4,
         "N": 8.5,
         "HX": 88,
         "HR": 77,
-        "W": 13.9,
+        "W": 9.7,
         "WDG": 34
       }
     },
