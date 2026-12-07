@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-06T20:00",
-  "captured_at": "2026-12-06T21:54:17Z",
+  "captured_at": "2026-12-07T03:32:07Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 65,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -85,6 +85,26 @@
       "dv": null,
       "pres": null,
       "ubi": "VALLS"
+    },
+    {
+      "id": "AE_0042Y",
+      "indicativo": "0042Y",
+      "name": "TARRAGONA",
+      "lon": 1.25,
+      "lat": 41.12,
+      "elev": 55,
+      "hour": "2026-12-06T20:00",
+      "fint": "2026-12-06T19:00:00+0000",
+      "prec": 0.0,
+      "hr": 75.0,
+      "ta": 13.1,
+      "tamax": 13.8,
+      "tamin": 13.1,
+      "vmax": 2.3,
+      "vv": 0.5,
+      "dv": 118.0,
+      "pres": null,
+      "ubi": "TARRAGONA  FAC. GEOGRAFIA"
     },
     {
       "id": "AE_0061X",
@@ -805,6 +825,26 @@
       "dv": 87.0,
       "pres": 815.2,
       "ubi": "CAP DE REC"
+    },
+    {
+      "id": "AE_9632X",
+      "indicativo": "9632X",
+      "name": "TUIXENT",
+      "lon": 1.57,
+      "lat": 42.23,
+      "elev": 1196,
+      "hour": "2026-12-06T20:00",
+      "fint": "2026-12-06T19:00:00+0000",
+      "prec": 0.0,
+      "hr": 96.0,
+      "ta": 3.4,
+      "tamax": 3.4,
+      "tamin": 3.4,
+      "vmax": 0.9,
+      "vv": 0.1,
+      "dv": 336.0,
+      "pres": null,
+      "ubi": "TUIXENT"
     },
     {
       "id": "AE_9638D",
