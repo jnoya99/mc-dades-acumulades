@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-11-24",
-  "captured_at": "2026-12-12T11:45:47Z",
+  "captured_at": "2026-12-13T09:30:01Z",
   "source": "aemet-opendata",
-  "n_stations": 73,
+  "n_stations": 74,
   "stations": [
     {
       "id": "AE_0002I",
@@ -788,6 +788,34 @@
         "HR": 68,
         "W": 8.6,
         "WDG": 22
+      }
+    },
+    {
+      "id": "AE_0321",
+      "indicativo": "0321",
+      "name": "CAMPDEVANOL",
+      "lon": 2.17,
+      "lat": 42.22,
+      "elev": 731,
+      "provincia": "GIRONA",
+      "prec": "0,1",
+      "tmax": "12,1",
+      "tmin": "0,9",
+      "tmed": "6,5",
+      "hrMedia": "79",
+      "hrMax": "95",
+      "hrMin": "48",
+      "velmedia": null,
+      "racha": null,
+      "dir": null,
+      "cell": {
+        "P": 0.1,
+        "TX": 12.1,
+        "N": 0.9,
+        "HX": 95,
+        "HR": 79,
+        "W": null,
+        "WDG": null
       }
     },
     {
