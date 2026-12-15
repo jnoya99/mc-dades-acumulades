@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-12-07",
-  "captured_at": "2026-12-14T09:54:44Z",
+  "captured_at": "2026-12-15T15:57:44Z",
   "source": "aemet-opendata",
   "n_stations": 70,
   "stations": [
@@ -490,7 +490,7 @@
       "lat": 41.39,
       "elev": 26,
       "provincia": "BARCELONA",
-      "prec": null,
+      "prec": "0,0",
       "tmax": null,
       "tmin": null,
       "tmed": null,
@@ -501,7 +501,7 @@
       "racha": null,
       "dir": null,
       "cell": {
-        "P": null,
+        "P": 0,
         "TX": null,
         "N": null,
         "HX": null,
@@ -1722,7 +1722,7 @@
       "lat": 40.95,
       "elev": 495,
       "provincia": "TARRAGONA",
-      "prec": null,
+      "prec": "0,0",
       "tmax": "13,1",
       "tmin": "3,5",
       "tmed": "8,3",
@@ -1733,7 +1733,7 @@
       "racha": null,
       "dir": null,
       "cell": {
-        "P": null,
+        "P": 0,
         "TX": 13.1,
         "N": 3.5,
         "HX": 98,
@@ -1838,7 +1838,7 @@
       "tmax": "17,3",
       "tmin": "6,1",
       "tmed": "11,7",
-      "hrMedia": "72",
+      "hrMedia": "71",
       "hrMax": "90",
       "hrMin": "55",
       "velmedia": "3,6",
@@ -1849,7 +1849,7 @@
         "TX": 17.3,
         "N": 6.1,
         "HX": 90,
-        "HR": 72,
+        "HR": 71,
         "W": 8.1,
         "WDG": 99
       }

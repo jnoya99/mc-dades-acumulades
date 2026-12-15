@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-12-06",
-  "captured_at": "2026-12-14T09:54:44Z",
+  "captured_at": "2026-12-15T15:57:44Z",
   "source": "aemet-opendata",
   "n_stations": 70,
   "stations": [
@@ -1778,7 +1778,7 @@
       "lat": 41.25,
       "elev": 363,
       "provincia": "TARRAGONA",
-      "prec": null,
+      "prec": "0,0",
       "tmax": "13,4",
       "tmin": "3,9",
       "tmed": "8,6",
@@ -1789,7 +1789,7 @@
       "racha": "4,4",
       "dir": "26",
       "cell": {
-        "P": null,
+        "P": 0,
         "TX": 13.4,
         "N": 3.9,
         "HX": 96,

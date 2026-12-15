@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-12-03",
-  "captured_at": "2026-12-14T09:54:44Z",
+  "captured_at": "2026-12-15T15:57:44Z",
   "source": "aemet-opendata",
-  "n_stations": 68,
+  "n_stations": 69,
   "stations": [
     {
       "id": "AE_0002I",
@@ -1236,6 +1236,34 @@
         "HR": 88,
         "W": 2.5,
         "WDG": 34
+      }
+    },
+    {
+      "id": "AE_9647X",
+      "indicativo": "9647X",
+      "name": "TORÀ",
+      "lon": 1.4,
+      "lat": 41.81,
+      "elev": 435,
+      "provincia": "LLEIDA",
+      "prec": "0,0",
+      "tmax": null,
+      "tmin": null,
+      "tmed": null,
+      "hrMedia": null,
+      "hrMax": null,
+      "hrMin": null,
+      "velmedia": null,
+      "racha": null,
+      "dir": null,
+      "cell": {
+        "P": 0,
+        "TX": null,
+        "N": null,
+        "HX": null,
+        "HR": null,
+        "W": null,
+        "WDG": null
       }
     },
     {
