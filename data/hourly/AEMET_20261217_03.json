@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-17T03:00",
-  "captured_at": "2026-12-17T05:56:14Z",
+  "captured_at": "2026-12-17T13:11:32Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 64,
+  "n_stations": 66,
   "stations": [
     {
       "id": "AE_0002I",
@@ -125,6 +125,26 @@
       "dv": 51.0,
       "pres": null,
       "ubi": "VILAFRANCA DEL PENEDÈS"
+    },
+    {
+      "id": "AE_0073X",
+      "indicativo": "0073X",
+      "name": "SITGES",
+      "lon": 1.85,
+      "lat": 41.24,
+      "elev": 58,
+      "hour": "2026-12-17T03:00",
+      "fint": "2026-12-17T02:00:00+0000",
+      "prec": 0.0,
+      "hr": 95.0,
+      "ta": 11.2,
+      "tamax": 11.2,
+      "tamin": 10.8,
+      "vmax": 1.7,
+      "vv": 0.2,
+      "dv": 354.0,
+      "pres": null,
+      "ubi": "SITGES  VALLCARCA"
     },
     {
       "id": "AE_0076",
@@ -765,6 +785,26 @@
       "dv": 359.0,
       "pres": 805.8,
       "ubi": "CAP DE REC"
+    },
+    {
+      "id": "AE_9632X",
+      "indicativo": "9632X",
+      "name": "TUIXENT",
+      "lon": 1.57,
+      "lat": 42.23,
+      "elev": 1196,
+      "hour": "2026-12-17T03:00",
+      "fint": "2026-12-17T02:00:00+0000",
+      "prec": 0.0,
+      "hr": 68.0,
+      "ta": 0.6,
+      "tamax": 0.6,
+      "tamin": 0.4,
+      "vmax": 0.9,
+      "vv": 0.0,
+      "dv": 298.0,
+      "pres": null,
+      "ubi": "TUIXENT"
     },
     {
       "id": "AE_9638D",
