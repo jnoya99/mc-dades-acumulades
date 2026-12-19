@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-18T21:00",
-  "captured_at": "2026-12-18T23:44:05Z",
+  "captured_at": "2026-12-19T05:16:59Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 62,
+  "n_stations": 65,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 141.0,
       "pres": 1006.0,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-12-18T21:00",
+      "fint": "2026-12-18T20:00:00+0000",
+      "prec": 0.0,
+      "hr": 93.0,
+      "ta": 8.4,
+      "tamax": 8.4,
+      "tamin": 8.1,
+      "vmax": 4.2,
+      "vv": 2.5,
+      "dv": 272.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -385,6 +405,26 @@
       "dv": 298.0,
       "pres": 1000.2,
       "ubi": "ARENYS DE MAR"
+    },
+    {
+      "id": "AE_0260X",
+      "indicativo": "0260X",
+      "name": "FOGARS DE MONTCLÚS",
+      "lon": 2.43,
+      "lat": 41.76,
+      "elev": 936,
+      "hour": "2026-12-18T21:00",
+      "fint": "2026-12-18T20:00:00+0000",
+      "prec": 0.0,
+      "hr": 89.0,
+      "ta": 3.4,
+      "tamax": 3.6,
+      "tamin": 3.2,
+      "vmax": null,
+      "vv": null,
+      "dv": null,
+      "pres": null,
+      "ubi": "FONTMARTINA"
     },
     {
       "id": "AE_0281Y",
@@ -885,6 +925,26 @@
       "dv": null,
       "pres": null,
       "ubi": "CABDELLA-CENTRAL"
+    },
+    {
+      "id": "AE_9707",
+      "indicativo": "9707",
+      "name": "LLIMIANA",
+      "lon": 0.91,
+      "lat": 42.07,
+      "elev": 515,
+      "hour": "2026-12-18T21:00",
+      "fint": "2026-12-18T20:00:00+0000",
+      "prec": 0.0,
+      "hr": 92.0,
+      "ta": 3.7,
+      "tamax": 3.7,
+      "tamin": 2.8,
+      "vmax": null,
+      "vv": null,
+      "dv": 125.0,
+      "pres": null,
+      "ubi": "LLIMIANA"
     },
     {
       "id": "AE_9718X",
