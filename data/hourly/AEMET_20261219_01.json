@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-19T01:00",
-  "captured_at": "2026-12-19T05:16:59Z",
+  "captured_at": "2026-12-19T12:15:16Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 64,
+  "n_stations": 66,
   "stations": [
     {
       "id": "AE_0002I",
@@ -125,6 +125,26 @@
       "dv": 125.0,
       "pres": null,
       "ubi": "VILAFRANCA DEL PENEDÈS"
+    },
+    {
+      "id": "AE_0073X",
+      "indicativo": "0073X",
+      "name": "SITGES",
+      "lon": 1.85,
+      "lat": 41.24,
+      "elev": 58,
+      "hour": "2026-12-19T01:00",
+      "fint": "2026-12-19T00:00:00+0000",
+      "prec": 0.0,
+      "hr": 88.0,
+      "ta": 9.9,
+      "tamax": 10.3,
+      "tamin": 9.8,
+      "vmax": 2.0,
+      "vv": 0.5,
+      "dv": 354.0,
+      "pres": null,
+      "ubi": "SITGES  VALLCARCA"
     },
     {
       "id": "AE_0076",
@@ -645,6 +665,26 @@
       "dv": 53.0,
       "pres": null,
       "ubi": "VALL DE BIANYA"
+    },
+    {
+      "id": "AE_0411X",
+      "indicativo": "0411X",
+      "name": "CASTELLÓ D'EMPÚRIES",
+      "lon": 3.09,
+      "lat": 42.22,
+      "elev": 2,
+      "hour": "2026-12-19T01:00",
+      "fint": "2026-12-19T00:00:00+0000",
+      "prec": 0.0,
+      "hr": 100.0,
+      "ta": 4.7,
+      "tamax": 4.7,
+      "tamin": 4.6,
+      "vmax": 1.1,
+      "vv": 0.4,
+      "dv": 201.0,
+      "pres": null,
+      "ubi": "CASTELLO D?EMPURIES"
     },
     {
       "id": "AE_0413A",
