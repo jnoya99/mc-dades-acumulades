@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-20T04:00",
-  "captured_at": "2026-12-20T08:14:30Z",
+  "captured_at": "2026-12-20T14:34:53Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 65,
+  "n_stations": 66,
   "stations": [
     {
       "id": "AE_0002I",
@@ -125,6 +125,26 @@
       "dv": 245.0,
       "pres": null,
       "ubi": "VILAFRANCA DEL PENEDÈS"
+    },
+    {
+      "id": "AE_0073X",
+      "indicativo": "0073X",
+      "name": "SITGES",
+      "lon": 1.85,
+      "lat": 41.24,
+      "elev": 58,
+      "hour": "2026-12-20T04:00",
+      "fint": "2026-12-20T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 62.0,
+      "ta": 9.8,
+      "tamax": 10.5,
+      "tamin": 8.7,
+      "vmax": 4.8,
+      "vv": 1.9,
+      "dv": 341.0,
+      "pres": null,
+      "ubi": "SITGES  VALLCARCA"
     },
     {
       "id": "AE_0076",
