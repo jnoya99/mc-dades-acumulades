@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-20T11:00",
-  "captured_at": "2026-12-20T14:34:53Z",
+  "captured_at": "2026-12-20T20:07:02Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 64,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 235.0,
       "pres": 999.6,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-12-20T11:00",
+      "fint": "2026-12-20T10:00:00+0000",
+      "prec": 0.0,
+      "hr": 70.0,
+      "ta": 10.9,
+      "tamax": 10.9,
+      "tamin": 9.4,
+      "vmax": 20.1,
+      "vv": 6.4,
+      "dv": 262.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -647,6 +667,26 @@
       "ubi": "VALL DE BIANYA"
     },
     {
+      "id": "AE_0411X",
+      "indicativo": "0411X",
+      "name": "CASTELLÓ D'EMPÚRIES",
+      "lon": 3.09,
+      "lat": 42.22,
+      "elev": 2,
+      "hour": "2026-12-20T11:00",
+      "fint": "2026-12-20T10:00:00+0000",
+      "prec": 0.0,
+      "hr": 100.0,
+      "ta": 8.0,
+      "tamax": 8.0,
+      "tamin": 4.4,
+      "vmax": 3.1,
+      "vv": 0.4,
+      "dv": 9.0,
+      "pres": null,
+      "ubi": "CASTELLO D?EMPURIES"
+    },
+    {
       "id": "AE_0413A",
       "indicativo": "0413A",
       "name": "MAÇANET DE CABRENYS",
@@ -765,6 +805,26 @@
       "dv": 0.0,
       "pres": 789.0,
       "ubi": "CAP DE REC"
+    },
+    {
+      "id": "AE_9632X",
+      "indicativo": "9632X",
+      "name": "TUIXENT",
+      "lon": 1.57,
+      "lat": 42.23,
+      "elev": 1196,
+      "hour": "2026-12-20T11:00",
+      "fint": "2026-12-20T10:00:00+0000",
+      "prec": 0.0,
+      "hr": 86.0,
+      "ta": 2.6,
+      "tamax": 2.6,
+      "tamin": 1.9,
+      "vmax": 4.4,
+      "vv": 2.2,
+      "dv": 352.0,
+      "pres": null,
+      "ubi": "TUIXENT"
     },
     {
       "id": "AE_9638D",
