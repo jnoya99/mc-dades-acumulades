@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-21T04:00",
-  "captured_at": "2026-12-21T05:44:37Z",
+  "captured_at": "2026-12-21T15:29:45Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 64,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -67,6 +67,26 @@
       "ubi": "REUS  AEROPUERTO"
     },
     {
+      "id": "AE_0042Y",
+      "indicativo": "0042Y",
+      "name": "TARRAGONA",
+      "lon": 1.25,
+      "lat": 41.12,
+      "elev": 55,
+      "hour": "2026-12-21T04:00",
+      "fint": "2026-12-21T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 62.0,
+      "ta": 9.4,
+      "tamax": 9.5,
+      "tamin": 8.6,
+      "vmax": 9.0,
+      "vv": 1.2,
+      "dv": 61.0,
+      "pres": null,
+      "ubi": "TARRAGONA  FAC. GEOGRAFIA"
+    },
+    {
       "id": "AE_0061X",
       "indicativo": "0061X",
       "name": "PONTONS",
@@ -105,6 +125,26 @@
       "dv": 265.0,
       "pres": null,
       "ubi": "VILAFRANCA DEL PENEDÈS"
+    },
+    {
+      "id": "AE_0073X",
+      "indicativo": "0073X",
+      "name": "SITGES",
+      "lon": 1.85,
+      "lat": 41.24,
+      "elev": 58,
+      "hour": "2026-12-21T04:00",
+      "fint": "2026-12-21T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 63.0,
+      "ta": 9.6,
+      "tamax": 9.7,
+      "tamin": 9.6,
+      "vmax": 13.7,
+      "vv": 7.0,
+      "dv": 329.0,
+      "pres": null,
+      "ubi": "SITGES  VALLCARCA"
     },
     {
       "id": "AE_0076",
@@ -765,6 +805,26 @@
       "dv": 322.0,
       "pres": 796.5,
       "ubi": "CAP DE REC"
+    },
+    {
+      "id": "AE_9632X",
+      "indicativo": "9632X",
+      "name": "TUIXENT",
+      "lon": 1.57,
+      "lat": 42.23,
+      "elev": 1196,
+      "hour": "2026-12-21T04:00",
+      "fint": "2026-12-21T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 45.0,
+      "ta": 3.8,
+      "tamax": 3.8,
+      "tamin": 2.7,
+      "vmax": 7.3,
+      "vv": 3.3,
+      "dv": 317.0,
+      "pres": null,
+      "ubi": "TUIXENT"
     },
     {
       "id": "AE_9638D",
