@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-22T04:00",
-  "captured_at": "2026-12-22T06:46:21Z",
+  "captured_at": "2026-12-22T15:54:38Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 65,
+  "n_stations": 68,
   "stations": [
     {
       "id": "AE_0002I",
@@ -67,6 +67,26 @@
       "ubi": "REUS  AEROPUERTO"
     },
     {
+      "id": "AE_0034X",
+      "indicativo": "0034X",
+      "name": "VALLS",
+      "lon": 1.26,
+      "lat": 41.29,
+      "elev": 233,
+      "hour": "2026-12-22T04:00",
+      "fint": "2026-12-22T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 83.0,
+      "ta": 7.3,
+      "tamax": 8.2,
+      "tamin": 7.3,
+      "vmax": null,
+      "vv": null,
+      "dv": null,
+      "pres": null,
+      "ubi": "VALLS"
+    },
+    {
       "id": "AE_0042Y",
       "indicativo": "0042Y",
       "name": "TARRAGONA",
@@ -125,6 +145,26 @@
       "dv": 222.0,
       "pres": null,
       "ubi": "VILAFRANCA DEL PENEDÈS"
+    },
+    {
+      "id": "AE_0073X",
+      "indicativo": "0073X",
+      "name": "SITGES",
+      "lon": 1.85,
+      "lat": 41.24,
+      "elev": 58,
+      "hour": "2026-12-22T04:00",
+      "fint": "2026-12-22T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 71.0,
+      "ta": 10.9,
+      "tamax": 11.1,
+      "tamin": 10.4,
+      "vmax": 7.9,
+      "vv": 2.7,
+      "dv": 352.0,
+      "pres": null,
+      "ubi": "SITGES  VALLCARCA"
     },
     {
       "id": "AE_0076",
@@ -645,6 +685,26 @@
       "dv": 272.0,
       "pres": null,
       "ubi": "VALL DE BIANYA"
+    },
+    {
+      "id": "AE_0411X",
+      "indicativo": "0411X",
+      "name": "CASTELLÓ D'EMPÚRIES",
+      "lon": 3.09,
+      "lat": 42.22,
+      "elev": 2,
+      "hour": "2026-12-22T04:00",
+      "fint": "2026-12-22T03:00:00+0000",
+      "prec": 0.0,
+      "hr": 91.0,
+      "ta": 6.9,
+      "tamax": 7.2,
+      "tamin": 6.9,
+      "vmax": 1.0,
+      "vv": 0.5,
+      "dv": 323.0,
+      "pres": null,
+      "ubi": "CASTELLO D?EMPURIES"
     },
     {
       "id": "AE_0413A",
