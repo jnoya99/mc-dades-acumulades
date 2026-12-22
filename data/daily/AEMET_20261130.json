@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-11-30",
-  "captured_at": "2026-12-21T00:59:00Z",
+  "captured_at": "2026-12-22T03:08:55Z",
   "source": "aemet-opendata",
   "n_stations": 74,
   "stations": [
@@ -243,7 +243,7 @@
       "tmin": "9,1",
       "tmed": "12,4",
       "hrMedia": "73",
-      "hrMax": "85",
+      "hrMax": "86",
       "hrMin": "64",
       "velmedia": "3,6",
       "racha": "13,3",
@@ -252,7 +252,7 @@
         "P": 0,
         "TX": 15.6,
         "N": 9.1,
-        "HX": 85,
+        "HX": 86,
         "HR": 73,
         "W": 13.3,
         "WDG": 34
