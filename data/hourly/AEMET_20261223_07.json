@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-23T07:00",
-  "captured_at": "2026-12-23T11:30:48Z",
+  "captured_at": "2026-12-23T19:01:24Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 67,
+  "n_stations": 68,
   "stations": [
     {
       "id": "AE_0002I",
@@ -985,6 +985,26 @@
       "dv": 30.0,
       "pres": 928.6,
       "ubi": "TALARN"
+    },
+    {
+      "id": "AE_9707",
+      "indicativo": "9707",
+      "name": "LLIMIANA",
+      "lon": 0.91,
+      "lat": 42.07,
+      "elev": 515,
+      "hour": "2026-12-23T07:00",
+      "fint": "2026-12-23T06:00:00+0000",
+      "prec": 0.0,
+      "hr": 58.0,
+      "ta": -0.1,
+      "tamax": 1.3,
+      "tamin": -0.1,
+      "vmax": null,
+      "vv": null,
+      "dv": 70.0,
+      "pres": null,
+      "ubi": "LLIMIANA"
     },
     {
       "id": "AE_9718X",
