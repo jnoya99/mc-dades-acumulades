@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-12-19",
-  "captured_at": "2026-12-23T01:59:59Z",
+  "captured_at": "2026-12-24T02:18:41Z",
   "source": "aemet-opendata",
-  "n_stations": 68,
+  "n_stations": 69,
   "stations": [
     {
       "id": "AE_0002I",
@@ -88,6 +88,34 @@
         "HR": 83,
         "W": 21.1,
         "WDG": 27
+      }
+    },
+    {
+      "id": "AE_0034X",
+      "indicativo": "0034X",
+      "name": "VALLS",
+      "lon": 1.26,
+      "lat": 41.29,
+      "elev": 233,
+      "provincia": "TARRAGONA",
+      "prec": "2,4",
+      "tmax": "16,2",
+      "tmin": "7,4",
+      "tmed": "11,8",
+      "hrMedia": "85",
+      "hrMax": "97",
+      "hrMin": "56",
+      "velmedia": null,
+      "racha": null,
+      "dir": null,
+      "cell": {
+        "P": 2.4,
+        "TX": 16.2,
+        "N": 7.4,
+        "HX": 97,
+        "HR": 85,
+        "W": null,
+        "WDG": null
       }
     },
     {
