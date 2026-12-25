@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-25T10:00",
-  "captured_at": "2026-12-25T13:53:00Z",
+  "captured_at": "2026-12-25T19:52:24Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 68,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 331.0,
       "pres": 1023.5,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-12-25T10:00",
+      "fint": "2026-12-25T09:00:00+0000",
+      "prec": 0.0,
+      "hr": 38.0,
+      "ta": 13.0,
+      "tamax": 13.0,
+      "tamin": 12.4,
+      "vmax": 12.3,
+      "vv": 7.9,
+      "dv": 282.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -665,6 +685,26 @@
       "dv": 282.0,
       "pres": null,
       "ubi": "VALL DE BIANYA"
+    },
+    {
+      "id": "AE_0411X",
+      "indicativo": "0411X",
+      "name": "CASTELLÓ D'EMPÚRIES",
+      "lon": 3.09,
+      "lat": 42.22,
+      "elev": 2,
+      "hour": "2026-12-25T10:00",
+      "fint": "2026-12-25T09:00:00+0000",
+      "prec": 0.0,
+      "hr": 18.0,
+      "ta": 20.7,
+      "tamax": 20.7,
+      "tamin": 18.9,
+      "vmax": 10.6,
+      "vv": 5.2,
+      "dv": 320.0,
+      "pres": null,
+      "ubi": "CASTELLO D?EMPURIES"
     },
     {
       "id": "AE_0413A",
