@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-25T03:00",
-  "captured_at": "2026-12-25T06:07:05Z",
+  "captured_at": "2026-12-25T13:53:00Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -805,6 +805,26 @@
       "dv": 325.0,
       "pres": 816.2,
       "ubi": "CAP DE REC"
+    },
+    {
+      "id": "AE_9632X",
+      "indicativo": "9632X",
+      "name": "TUIXENT",
+      "lon": 1.57,
+      "lat": 42.23,
+      "elev": 1196,
+      "hour": "2026-12-25T03:00",
+      "fint": "2026-12-25T02:00:00+0000",
+      "prec": 0.0,
+      "hr": 49.0,
+      "ta": 4.7,
+      "tamax": 4.7,
+      "tamin": 4.1,
+      "vmax": 1.2,
+      "vv": 0.3,
+      "dv": 145.0,
+      "pres": null,
+      "ubi": "TUIXENT"
     },
     {
       "id": "AE_9638D",
