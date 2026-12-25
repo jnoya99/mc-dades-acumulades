@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-24T21:00",
-  "captured_at": "2026-12-24T22:58:32Z",
+  "captured_at": "2026-12-25T06:07:05Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 64,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 300.0,
       "pres": 1026.2,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-12-24T21:00",
+      "fint": "2026-12-24T20:00:00+0000",
+      "prec": 0.0,
+      "hr": 28.0,
+      "ta": 13.7,
+      "tamax": 15.1,
+      "tamin": 13.7,
+      "vmax": 10.5,
+      "vv": 4.6,
+      "dv": 303.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -847,6 +867,26 @@
       "ubi": "TORÀ"
     },
     {
+      "id": "AE_9650X",
+      "indicativo": "9650X",
+      "name": "ARTESA DE SEGRE",
+      "lon": 1.11,
+      "lat": 41.88,
+      "elev": 400,
+      "hour": "2026-12-24T21:00",
+      "fint": "2026-12-24T20:00:00+0000",
+      "prec": 0.0,
+      "hr": 89.0,
+      "ta": 1.4,
+      "tamax": 1.6,
+      "tamin": 1.4,
+      "vmax": null,
+      "vv": null,
+      "dv": null,
+      "pres": null,
+      "ubi": "ARTESA DE SEGRE"
+    },
+    {
       "id": "AE_9657X",
       "indicativo": "9657X",
       "name": "ESTERRI D'ÀNEU",
@@ -925,6 +965,26 @@
       "dv": 68.0,
       "pres": 937.1,
       "ubi": "TALARN"
+    },
+    {
+      "id": "AE_9707",
+      "indicativo": "9707",
+      "name": "LLIMIANA",
+      "lon": 0.91,
+      "lat": 42.07,
+      "elev": 515,
+      "hour": "2026-12-24T21:00",
+      "fint": "2026-12-24T20:00:00+0000",
+      "prec": 0.0,
+      "hr": 67.0,
+      "ta": 3.4,
+      "tamax": 3.9,
+      "tamin": 3.4,
+      "vmax": null,
+      "vv": null,
+      "dv": 332.0,
+      "pres": null,
+      "ubi": "LLIMIANA"
     },
     {
       "id": "AE_9718X",
