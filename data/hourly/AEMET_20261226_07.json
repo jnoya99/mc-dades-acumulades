@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-26T07:00",
-  "captured_at": "2026-12-26T13:11:15Z",
+  "captured_at": "2026-12-26T18:53:30Z",
   "source": "aemet-opendata-observacion-todas",
   "n_stations": 67,
   "stations": [
