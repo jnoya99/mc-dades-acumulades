@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-25T17:00",
-  "captured_at": "2026-12-25T19:52:24Z",
+  "captured_at": "2026-12-26T00:03:21Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 274.0,
       "pres": 1019.5,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-12-25T17:00",
+      "fint": "2026-12-25T16:00:00+0000",
+      "prec": 0.0,
+      "hr": 33.0,
+      "ta": 14.0,
+      "tamax": 15.5,
+      "tamin": 14.0,
+      "vmax": 15.6,
+      "vv": 9.7,
+      "dv": 293.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
