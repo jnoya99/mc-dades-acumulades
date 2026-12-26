@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-26T16:00",
-  "captured_at": "2026-12-26T18:53:30Z",
+  "captured_at": "2026-12-26T23:41:32Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -445,6 +445,26 @@
       "dv": null,
       "pres": null,
       "ubi": "FONTMARTINA"
+    },
+    {
+      "id": "AE_0281Y",
+      "indicativo": "0281Y",
+      "name": "BLANES",
+      "lon": 2.81,
+      "lat": 41.68,
+      "elev": 45,
+      "hour": "2026-12-26T16:00",
+      "fint": "2026-12-26T15:00:00+0000",
+      "prec": 0.0,
+      "hr": 83.0,
+      "ta": 14.6,
+      "tamax": 14.9,
+      "tamin": 14.6,
+      "vmax": 6.5,
+      "vv": 2.7,
+      "dv": 62.0,
+      "pres": null,
+      "ubi": "BLANES  JARDIN BOTANICO"
     },
     {
       "id": "AE_0284X",
