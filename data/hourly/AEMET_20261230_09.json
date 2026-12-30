@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-30T09:00",
-  "captured_at": "2026-12-30T11:55:18Z",
+  "captured_at": "2026-12-30T19:36:25Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 65,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -25,6 +25,26 @@
       "dv": 211.0,
       "pres": 1017.1,
       "ubi": "VANDELLÓS"
+    },
+    {
+      "id": "AE_0009X",
+      "indicativo": "0009X",
+      "name": "ALFORJA",
+      "lon": 0.96,
+      "lat": 41.21,
+      "elev": 406,
+      "hour": "2026-12-30T09:00",
+      "fint": "2026-12-30T08:00:00+0000",
+      "prec": 0.0,
+      "hr": 100.0,
+      "ta": 5.6,
+      "tamax": 5.6,
+      "tamin": 4.6,
+      "vmax": 2.0,
+      "vv": 0.2,
+      "dv": 16.0,
+      "pres": null,
+      "ubi": "ALFORJA"
     },
     {
       "id": "AE_0016A",
@@ -945,6 +965,26 @@
       "dv": 360.0,
       "pres": 926.5,
       "ubi": "TALARN"
+    },
+    {
+      "id": "AE_9707",
+      "indicativo": "9707",
+      "name": "LLIMIANA",
+      "lon": 0.91,
+      "lat": 42.07,
+      "elev": 515,
+      "hour": "2026-12-30T09:00",
+      "fint": "2026-12-30T08:00:00+0000",
+      "prec": 0.0,
+      "hr": 88.0,
+      "ta": 0.7,
+      "tamax": 0.8,
+      "tamin": 0.7,
+      "vmax": null,
+      "vv": null,
+      "dv": 318.0,
+      "pres": null,
+      "ubi": "LLIMIANA"
     },
     {
       "id": "AE_9718X",
