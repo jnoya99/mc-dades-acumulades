@@ -2,7 +2,7 @@
   "ccaa": "AEMET-CAT",
   "mode": "daily",
   "date": "2026-12-25",
-  "captured_at": "2026-12-29T04:09:30Z",
+  "captured_at": "2026-12-30T02:31:36Z",
   "source": "aemet-opendata",
   "n_stations": 70,
   "stations": [
@@ -1918,7 +1918,7 @@
       "lat": 42.7,
       "elev": 1161,
       "provincia": "LLEIDA",
-      "prec": "9,7",
+      "prec": null,
       "tmax": "4,8",
       "tmin": "-0,9",
       "tmed": "2,0",
@@ -1929,7 +1929,7 @@
       "racha": "5,3",
       "dir": "06",
       "cell": {
-        "P": 9.7,
+        "P": null,
         "TX": 4.8,
         "N": -0.9,
         "HX": 99,
