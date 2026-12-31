@@ -2,9 +2,9 @@
   "ccaa": "AEMET-CAT",
   "mode": "hourly",
   "hour": "2026-12-30T16:00",
-  "captured_at": "2026-12-30T19:36:25Z",
+  "captured_at": "2026-12-31T01:04:23Z",
   "source": "aemet-opendata-observacion-todas",
-  "n_stations": 66,
+  "n_stations": 67,
   "stations": [
     {
       "id": "AE_0002I",
@@ -425,6 +425,26 @@
       "dv": 225.0,
       "pres": 1007.0,
       "ubi": "ARENYS DE MAR"
+    },
+    {
+      "id": "AE_0260X",
+      "indicativo": "0260X",
+      "name": "FOGARS DE MONTCLÚS",
+      "lon": 2.43,
+      "lat": 41.76,
+      "elev": 936,
+      "hour": "2026-12-30T16:00",
+      "fint": "2026-12-30T15:00:00+0000",
+      "prec": 0.0,
+      "hr": 58.0,
+      "ta": 10.9,
+      "tamax": 11.8,
+      "tamin": 10.9,
+      "vmax": null,
+      "vv": null,
+      "dv": null,
+      "pres": null,
+      "ubi": "FONTMARTINA"
     },
     {
       "id": "AE_0281Y",
