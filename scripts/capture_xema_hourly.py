@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Persist XEMA semi-hourly observations as an hourly archive.
 
-Same shape as ESCAT/AEMET hourly capture:
+Same shape as ESCAT hourly capture:
 
   data/hourly/XEMA_YYYYMMDD_HH.json
   docs/hourly_rain_xema.json

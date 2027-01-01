@@ -20,10 +20,6 @@ La mateixa captura horària desa també snapshots d’humitat, vent i temperatur
 | **Action horària** | Cron `0 * * * *` (cada hora UTC) |
 | **`scripts/capture_hourly.py`** | Snapshot horari → `data/hourly/ESCAT_YYYYMMDD_HH.json` + `docs/hourly_rain.json` (Ph slim: zeros omitted) + `docs/hourly_meteo.json` (Ph + HR/W/…) |
 | **`scripts/capture_mountain.py`** | 86 estacions muntanya (MO/MG/CMI/MCADI) → `data/{daily,hourly}/MOUNTAIN_*` + `docs/panel_mountain.json` / `hourly_*_mountain.json` |
-| **Action AEMET diària** | Cron `0 22 * * *` UTC → `docs/panel_aemet.json` (secret `AEMET_API_KEY`; fallback HF) |
-| **`scripts/capture_aemet.py`** | 87 estacions CAT (`AE_*`) · OpenData diari o mirall HuggingFace |
-| **Action AEMET horària** | Cron `20 */2 * * *` UTC → `docs/hourly_rain_aemet.json` + `hourly_meteo_aemet.json` |
-| **`scripts/capture_aemet_hourly.py`** | OpenData `observacion/convencional/todas` (1 crida) · Ph = `prec` horari |
 | **Action XEMA horària** | Cron `35 * * * *` UTC → `docs/hourly_rain_xema.json` + `hourly_meteo_xema.json` |
 | **`scripts/capture_xema_hourly.py`** | Socrata `nzvn-apee` (públic, sense clau) · PPT 35 + T/HR/vent · hora Europe/Madrid |
 | **`scripts/http_util.py`** | GET compartit amb reintents (backoff + jitter; timeouts, URLError, HTTP 429/5xx) |
@@ -138,49 +134,6 @@ Throttle: GETs seqüencials amb delay ~0.4–0.8 s (baixa concurrència). Reinte
 Fora d’abast d’aquest arxiu: 35 ESCAT excloses per QC, XEMA, Weather Underground (cal API key).
 
 
-## AEMET Catalunya (additive)
-
-Manifest: `data/stations_aemet.json` (**87** estacions, IDs `AE_<indicativo>` — mateix catàleg que Bolets Explorador `AEMET_ST`).
-
-| Peça | Descripció |
-|---|---|
-| **Action `daily-aemet`** | Cron `0 22 * * *` UTC + `workflow_dispatch` |
-| **`scripts/capture_aemet.py`** | OpenData climatologia diària → `data/daily/AEMET_YYYYMMDD.json` + `docs/panel_aemet.json` |
-| **Action `hourly-aemet`** | Cron `20 */2 * * *` UTC + `workflow_dispatch` |
-| **`scripts/capture_aemet_hourly.py`** | OpenData observació convencional → `data/hourly/AEMET_YYYYMMDD_HH.json` + `docs/hourly_*_aemet.json` |
-| **Secret** | `AEMET_API_KEY` (JWT d'[AEMET OpenData](https://opendata.aemet.es/)) |
-
-```bash
-# diari — amb clau (recomanat)
-export AEMET_API_KEY='…'
-python3 scripts/capture_aemet.py --source api --force
-
-# diari — sense clau: mirall HuggingFace datania/aemet (pot anar amb retard)
-python3 scripts/capture_aemet.py --source hf --force
-
-# horari — obliga secret (no hi ha mirall HF d'observació horària)
-python3 scripts/capture_aemet_hourly.py --force
-python3 scripts/capture_aemet_hourly.py --rebuild-only
-```
-
-Productes diaris (`ccaa: "AEMET-CAT"`, schema com `panel_mountain.json`):
-
-- `docs/panel_aemet.json` → Pages `…/panel_aemet.json`
-- Sèries `AE_*` amb cel·les `{P, TX, N, HX, HR, W, WDG}` (prec / tmax / tmin / hrMax / hrMedia / racha / dir)
-
-Productes horaris (schema com `hourly_rain.json` / `hourly_meteo.json`):
-
-- `docs/hourly_rain_aemet.json` — `series[AE_*][YYYY-MM-DDTHH:00] = Ph_mm`
-- `docs/hourly_meteo_aemet.json` — `seriesPh` + snapshots `seriesHR`/`seriesT`/`seriesTX`/`seriesTN`/`seriesW`/`seriesWA`/`seriesWDG`
-- **Ph:** AEMET `prec` ja és mm de l'hora que acaba a `fint` (UTC) → es publica directe (sense delta de cumulatiu ESCAT). Segell d'hora = Europe/Madrid.
-- **Font:** una sola crida `GET /observacion/convencional/todas` (finestra rodant ~12–24 h). El cron cada 2 h acumula l'arxiu de ~14 dies a `data/hourly/AEMET_*`.
-- Només estacions amb observació convencional entren a la sèrie (típicament ~60–70 de les 87 del catàleg; la resta són climatològiques sense feed horari).
-
-> **Secret:** `gh secret set AEMET_API_KEY -R jnoya99/mc-dades-acumulades`  
-> Sol·licitud gratuïta a https://opendata.aemet.es/ (centre de descàrregues → API Key).  
-> Sense secret, l'Action diària fa fallback al mirall HF; l'horària **falla** (no inventa sèries).
-
-
 ## XEMA horària (provisional fins al diari oficial)
 
 El diari oficial XEMA (variables 1300, 1000, …) va ~2 dies tard. Aquesta captura
@@ -213,18 +166,12 @@ https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo.json
 https://jnoya99.github.io/mc-dades-acumulades/panel_mountain.json
 https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_mountain.json
 https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_mountain.json
-https://jnoya99.github.io/mc-dades-acumulades/panel_aemet.json
-https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_aemet.json
-https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_aemet.json
 ```
 
 ```js
 window.__MC_REMOTE_URL = "https://jnoya99.github.io/mc-dades-acumulades/panel.json";
 window.__MC_HOURLY_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_rain.json";
 window.__MC_HOURLY_METEO_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo.json";
-window.__AEMET_PANEL_URL = "https://jnoya99.github.io/mc-dades-acumulades/panel_aemet.json";
-window.__AEMET_HOURLY_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_aemet.json";
-window.__AEMET_HOURLY_METEO_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_aemet.json";
 window.__XEMA_HOURLY_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_xema.json";
 window.__XEMA_HOURLY_METEO_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_xema.json";
 ```

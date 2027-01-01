@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sanity checks for docs/rain_intensity_{escat,mountain,aemet}.json.
+"""Sanity checks for docs/rain_intensity_{escat,mountain}.json.
 
 1. schema / ranges (fractions 0..1000, non-increasing in theta, P_x10 > 0);
 2. every kept day agrees with its daily panel P (the quality rule);
@@ -20,7 +20,7 @@ xc = {}
 for s in load("hourly_meteo_xema.json").get("stations", []):
     if s.get("lat") is not None: xc[str(s.get("id") or s.get("codi"))] = (float(s["lat"]), float(s["lon"]))
 fail = 0
-for src, panel, cfile in (("escat", "panel.json", "panel.json"), ("mountain", "panel_mountain.json", "panel_mountain.json"), ("aemet", "panel_aemet.json", "panel_aemet.json")):
+for src, panel, cfile in (("escat", "panel.json", "panel.json"), ("mountain", "panel_mountain.json", "panel_mountain.json")):
     j = load(f"rain_intensity_{src}.json"); dd = days(j); pan = load(panel)["series"]; cc = coords(load(cfile))
     n = bad = 0; pairs = []
     for sid, ds in dd.items():

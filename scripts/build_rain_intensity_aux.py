@@ -7,10 +7,9 @@ from the hourly archives this repo already captures:
   escat     Meteoclimatic ESCAT (MC_*)          data/hourly/ESCAT_*     -> docs/rain_intensity_escat.json
   mountain  MeteOsona / Meteoguilleries / Meteocadí (MO_*, MG_*, MCADI_)
                                                 data/hourly/MOUNTAIN_*  -> docs/rain_intensity_mountain.json
-  aemet     AEMET OpenData conventional (AE_*)  data/hourly/AEMET_*     -> docs/rain_intensity_aemet.json
 
 Hourly Ph comes from the SAME builders that publish hourly_rain*.json
-(capture_hourly / capture_mountain / capture_aemet_hourly), so the numbers are
+(capture_hourly / capture_mountain), so the numbers are
 identical to the public hourly files.  A station-day is kept only when its
 hourly profile is trustworthy:
 
@@ -18,9 +17,6 @@ hourly profile is trustworthy:
       - every capture with rain must come <= 1 h after the previous capture of
         that station (a longer gap would lump several hours into one burst);
       - there is a capture at or after 20:00 Madrid;
-  * AEMET (prec per hour): all 24 hours present.  The day window is the one of
-    AEMET's daily value the app uses (07 UTC D -> 07 UTC D+1), verified against
-    panel_aemet.json (370 matches vs 2 mismatches; calendar day: 223 vs 148);
   * all sources: the day's hourly sum agrees with the daily panel P the app
     uses (|sum - P| <= max(0.5 mm, 15 %)), and P >= 0.1 mm.
   Rejected days are simply absent: the app keeps its daily model for them.
@@ -41,14 +37,12 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import capture_aemet_hourly as cah  # noqa: E402
 import capture_hourly as chy  # noqa: E402
 import capture_mountain as cmt  # noqa: E402
 from build_panel import load_keep  # noqa: E402
 from build_rain_intensity import (  # noqa: E402
     FC, P0, PET_REF, SCALE, THETAS, VERSION, fractions_from_hours, load_archive,
 )
-from capture_aemet import load_stations  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MADRID = ZoneInfo("Europe/Madrid")
@@ -60,8 +54,6 @@ SOURCES = {
               "label": "Meteoclimatic ESCAT hourly snapshots (cumulative deltas, hourly_rain.json builder)"},
     "mountain": {"prefix": "MOUNTAIN", "panel": "panel_mountain.json", "out": "rain_intensity_mountain.json",
                  "label": "MeteOsona/Meteoguilleries/Meteocadí hourly snapshots (hourly_rain_mountain.json builder)"},
-    "aemet": {"prefix": "AEMET", "panel": "panel_aemet.json", "out": "rain_intensity_aemet.json",
-              "label": "AEMET OpenData observacion convencional prec (hourly_rain_aemet.json builder)"},
 }
 
 
@@ -99,25 +91,10 @@ def ph_series(src: str, root: Path, hourly_dir: Path) -> tuple[dict[str, dict[st
         man = [m for m in cmt.load_manifest(root / "data" / "stations_mountain.json") if m.get("source") in cmt.HOURLY_SOURCES]
         ser = cmt.build_hourly_mountain([{"id": m["id"]} for m in man], hourly_dir)[0]["series"]
         pres = presence(hourly_dir, "MOUNTAIN", ["cum", "Precip.total", "Precip.diaria"], None)
-    else:
-        ser = cah.build_hourly_rain(load_stations(root / "data" / "stations_aemet.json"), hourly_dir)["series"]
-        pres = presence(hourly_dir, "AEMET", ["prec"], None)
     return {k: {h: float(v) for h, v in d.items() if v is not None} for k, d in ser.items()}, pres
 
 
-def aemet_window(day: str) -> list[str]:
-    d = date.fromisoformat(day)
-    t0 = datetime(d.year, d.month, d.day, 7, tzinfo=UTC)
-    return [(t0 + timedelta(hours=h + 1)).astimezone(MADRID).strftime("%Y-%m-%dT%H:00") for h in range(24)]
-
-
 def day_profile(src: str, sid: str, day: str, ser: dict[str, float], pres: list[str]) -> tuple[list[float] | None, str]:
-    if src == "aemet":
-        hs = aemet_window(day)
-        ps = set(pres)
-        if not all(h in ps for h in hs):
-            return None, "incomplete"
-        return [max(0.0, ser.get(h, 0.0)) for h in hs], ""
     caps = [datetime.fromisoformat(h) for h in pres]
     d0 = datetime.fromisoformat(day + "T00:00")
     d1 = d0 + timedelta(days=1)
@@ -144,8 +121,6 @@ def evaluate(src: str, root: Path, hourly_dir: Path, today: date) -> tuple[dict[
         return {}, set(), {}
     first = date.fromisoformat(raw_days[0]) + timedelta(days=1)    # first raw day may be partial
     last = min(date.fromisoformat(raw_days[-1]), today - timedelta(days=1))
-    if src == "aemet":
-        last = min(last, date.fromisoformat(raw_days[-1]) - timedelta(days=1))  # window ends 09h next day
     window = {(first + timedelta(days=i)).isoformat() for i in range((last - first).days + 1)} if last >= first else set()
     rec: dict[str, dict[str, tuple[int, ...]]] = {}
     stats: dict[str, int] = {}
@@ -195,7 +170,7 @@ def build(src: str, root: Path, hourly_dir: Path, retain: int, today: date) -> t
         "version": VERSION,
         "built": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": SOURCES[src]["label"],
-        "day_window": "07 UTC D -> 07 UTC D+1 (AEMET daily value)" if src == "aemet" else "Madrid calendar day",
+        "day_window": "Madrid calendar day",
         "p0": P0, "fc": FC, "pet_ref": PET_REF, "theta_levels": list(THETAS), "scale": SCALE,
         "formula": "f(theta0) = peff/P of the app's hourly model; app interpolates linearly in theta",
         "quality": f"kept only if hourly profile complete and |sum-P_daily| <= max({TOL_MM} mm, {int(TOL_REL*100)} %)",

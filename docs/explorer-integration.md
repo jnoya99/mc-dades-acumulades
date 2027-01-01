@@ -106,8 +106,6 @@ GitHub Pages serveix amb capçaleres CORS permissives per a GET estàtic.
 |---|---|---|
 | `daily-escat` | `30 21 * * *` UTC | `data/daily/` + `panel.json` |
 | `hourly-escat` | `0 * * * *` UTC | `data/hourly/` + `hourly_rain.json` + `hourly_meteo.json` |
-| `daily-aemet` | `0 22 * * *` UTC | `data/daily/AEMET_*` + `panel_aemet.json` |
-| `hourly-aemet` | `20 */2 * * *` UTC | `data/hourly/AEMET_*` + `hourly_rain_aemet.json` + `hourly_meteo_aemet.json` |
 
 L’explorador veu hores/dies nous al proper reload.
 
@@ -124,33 +122,9 @@ https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_mountain.json
 
 Same field names as ESCAT (`P`/`TX`/`N`/… and `Ph`); `ccaa` is `"MOUNTAIN"`. See README for per-source field gaps.
 
-## AEMET Catalunya
-
-```text
-https://jnoya99.github.io/mc-dades-acumulades/panel_aemet.json
-https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_aemet.json
-https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_aemet.json
-```
-
-```js
-window.__AEMET_PANEL_URL = "https://jnoya99.github.io/mc-dades-acumulades/panel_aemet.json";
-window.__AEMET_HOURLY_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_aemet.json";
-window.__AEMET_HOURLY_METEO_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_aemet.json";
-// fallback jsDelivr: …/gh/jnoya99/mc-dades-acumulades@main/docs/panel_aemet.json
-//                  …/docs/hourly_rain_aemet.json · …/docs/hourly_meteo_aemet.json
-```
-
-IDs `AE_<indicativo>` (87 catàleg; ~60–70 amb observació horària convencional).
-
-- **Diari:** schema equal to mountain/ESCAT panel (`days` + `series[sid][day] = {P,TX,N,HX,HR,W,WDG}`).
-- **Horari:** mateix schema que `hourly_rain.json` / `hourly_meteo.json` (`hours`, `series` / `seriesPh`, snapshots HR/T/W).  
-  `Ph` = AEMET `prec` de l'hora (mm), convertit a segell Europe/Madrid; **no** cal delta de cumulatiu.  
-  L'explorador fusiona `hourly_rain_aemet.json` dins `__MC_HOURLY` (com la muntanya) perquè `mcAttachHourlyPh` engansi `n.Ph` als nodes `AE_*` i el dipòsit `pEff` horari (intensitat / xàfec) hi arribi.
-
-
 ## Slim hourly rain (`zeros_omitted`)
 
-From 2026-09-30 the published `hourly_rain.json` / `hourly_rain_mountain.json` / `hourly_rain_aemet.json` omit hours where Ph == 0. Schema unchanged for the explorador (`series[sid]` hour→mm map). Treat a missing hour as 0 mm for `peffApplyDay` / `n.Ph`; do not require a separate light URL. `hourly_meteo*` is unchanged in role (HR/W/T snapshots) and is **not** needed on the favorability / point-loading path — load on demand for station / rain UI only.
+From 2026-09-30 the published `hourly_rain.json` / `hourly_rain_mountain.json` omit hours where Ph == 0. Schema unchanged for the explorador (`series[sid]` hour→mm map). Treat a missing hour as 0 mm for `peffApplyDay` / `n.Ph`; do not require a separate light URL. `hourly_meteo*` is unchanged in role (HR/W/T snapshots) and is **not** needed on the favorability / point-loading path — load on demand for station / rain UI only.
 
 
 ## XEMA horària persistent (v764)
@@ -163,12 +137,10 @@ https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_xema.json
 ```js
 window.__XEMA_HOURLY_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_xema.json";
 window.__XEMA_HOURLY_METEO_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_xema.json";
-window.__AEMET_HOURLY_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_rain_aemet.json";
-window.__AEMET_HOURLY_METEO_URL = "https://jnoya99.github.io/mc-dades-acumulades/hourly_meteo_aemet.json";
 ```
 
 IDs XEMA = `codi_estacio`. Hora Europe/Madrid. `seriesW` en km/h.
-Si el dia ja té P oficial (XEMA ≤ lastK, o cel·la del panell MC/AEMET), l'explorador
+Si el dia ja té P oficial (XEMA ≤ lastK, o cel·la del panell MC), l'explorador
 no suma també el Ph horari. ET0, I30 i neu no surten d'aquest fitxer.
 
 ### `rain_intensity_xema.json` (diari · intensitat de la pluja)
